@@ -236,6 +236,15 @@ a.chip:hover{background:rgba(230,195,106,.2)}
 .posts a{display:grid;grid-template-columns:96px 1fr;gap:20px;align-items:center;text-decoration:none;color:inherit}
 .posts img{width:96px;height:96px;object-fit:cover;border-radius:12px}
 .posts h3{margin:0 0 6px;color:var(--gold2)}.posts p{margin:0;color:var(--muted)}
+.sticky-cta{display:none}
+@media (max-width:760px){.sticky-cta{display:flex;justify-content:center;position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+ background:linear-gradient(180deg,rgba(7,6,26,0),rgba(7,6,26,.92) 35%);}
+ .sticky-cta .btn{width:100%;max-width:420px;justify-content:center}
+ body{padding-bottom:78px}}
+.signs{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:16px}
+.signs a{display:block;text-align:center;padding:20px 10px;text-decoration:none;color:inherit}
+.signs .g{font-family:'DejaVu Sans',sans-serif;font-size:42px;color:var(--gold2);line-height:1}
+.signs h3{margin:10px 0 4px;color:var(--gold2)}.signs p{margin:0;color:var(--muted);font-size:15px}
 /* footer */
 footer{margin-top:70px;border-top:1px solid rgba(230,195,106,.16);background:rgba(5,6,18,.75)}
 footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px;padding:40px 20px 30px;font-size:16.5px;color:var(--muted)}
